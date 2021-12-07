@@ -78,15 +78,15 @@ Nov 20–21: Randomized UI testing with selected volunteers <br />
 
 ## Sprint 10
 ### November 22nd - November 27th
-- [ ] Finalize query history to CSV
-- [ ] Add CSS updates to the profile page
+- [x] Finalize query history to CSV
+- [x] Add CSS updates to the profile page
 
 ## Sprint 11
 ### November 27th - December 3rd
-- [ ] Continue updating CSS 
+- [] Continue updating CSS 
 
 ## Sprint 12
 ### December 3rd - December 6th (**Final sprint**)
-- [ ] Finalize Quagga.js integration into system 
-- [ ] Ensure CSV export is prepared for final demo
-- [ ] Add tool tips for demo
+- [] Finalize Quagga.js integration into system 
+- [] Ensure CSV export is prepared for final demo
+- [] Add tool tips for demo
