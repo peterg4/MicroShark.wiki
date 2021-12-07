@@ -72,7 +72,9 @@ Note: Sprints start each Monday
 - [x] Final Release Results
 - [x] Complete Final Presentation
 
-
+Nov 16–17: Backend testing to ensure that user accounts and barcode functionality are working
+Nov 18–19: Basic UI testing using predetermined test cases
+Nov 20–21: Randomized UI testing with selected volunteers
 
 
 ## Sprint 10
