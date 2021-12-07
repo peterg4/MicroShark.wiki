@@ -83,7 +83,7 @@ Nov 20–21: Randomized UI testing with selected volunteers <br />
 
 ## Sprint 11
 ### November 27th - December 3rd
-- [] Continue updating CSS 
+- [x] Continue updating CSS 
 
 ## Sprint 12
 ### December 3rd - December 6th (**Final sprint**)
