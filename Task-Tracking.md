@@ -29,12 +29,29 @@ Note: Sprints start each Monday
 
 ## Sprint 5
 ### October 19th - October 26th
+- [x] Design approach
+- [x] Sequence diagrams
+- [x] Mockup interface test plan
+- [x] Feature: user entries into MicroShark database
 
 ## Sprint 6
 ### October 26th - November 2nd
+- [x] Static class diagrams
+- [x] Feature: viewing history of tagged products
+- [x] Interim Release
+- [x] Barcode scanner
+- [x] Timestamps for product scan time
+- [x] Display whether the product was flagged for microplastics
+- [x] User entries into microplastics database
+
 
 ## Sprint 7
 ### November 2nd - November 9th
+- [x] Polish and prep for Beta Release
+- [x] Write testing documents
+- [x] Automate unit tests
+- [x] Add suggestions for alternative products
+- [x] Write informational pages about microplastics and pointers on how to upcycle common household items
 
 ## Sprint 8
 ### November 9th - November 16th
