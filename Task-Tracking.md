@@ -55,9 +55,17 @@ Note: Sprints start each Monday
 
 ## Sprint 8
 ### November 9th - November 16th
+- [x] Code Review
+- [x] Beta Release Demo
+- [x] Beta Release
+- [x] Viewing history of tagged products
+- [x] Timestamps for product scan time
+- [x] Suggestions for alternative products
+- [x] Informational pages about microplastics and pointers on how to upcycle common household items
 
 ## Sprint 9
 ### November 16th - November 22nd
+
 
 
 
