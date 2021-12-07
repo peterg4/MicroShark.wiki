@@ -69,8 +69,7 @@ Note: Sprints start each Monday
 - [x] Prices, links, suggestions of where alternative products can be purchased.
 - [x] Point system for scanning products
 - [x] Discussion forum where users can ask questions or discuss their own tips/tricks for eco-friendly decisions
-- [x] Final Release Results
-- [x] Complete Final Presentation
+
 
 Nov 16–17: Backend testing to ensure that user accounts and barcode functionality are working <br />
 Nov 18–19: Basic UI testing using predetermined test cases <br />
@@ -78,10 +77,16 @@ Nov 20–21: Randomized UI testing with selected volunteers <br />
 
 
 ## Sprint 10
-### November 22th - November 27th
+### November 22nd - November 27th
+- [ ] Finalize query history to CSV
+- [ ] Add CSS updates to the profile page
 
 ## Sprint 11
 ### November 27th - December 3rd
+- [ ] Continue updating CSS 
 
 ## Sprint 12
 ### December 3rd - December 6th (**Final sprint**)
+- [ ] Finalize Quagga.js integration into system 
+- [ ] Ensure CSV export is prepared for final demo
+- [ ] Add tool tips for demo
