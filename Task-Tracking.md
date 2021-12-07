@@ -65,6 +65,12 @@ Note: Sprints start each Monday
 
 ## Sprint 9
 ### November 16th - November 22nd
+- [x] Final Release
+- [x] Prices, links, suggestions of where alternative products can be purchased.
+- [x] Point system for scanning products
+- [x] Discussion forum where users can ask questions or discuss their own tips/tricks for eco-friendly decisions
+- [x] Final Release Results
+- [x] Complete Final Presentation
 
 
 
