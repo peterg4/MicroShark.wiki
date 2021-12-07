@@ -88,5 +88,5 @@ Nov 20–21: Randomized UI testing with selected volunteers <br />
 ## Sprint 12
 ### December 3rd - December 6th (**Final sprint**)
 - [x] Finalize Quagga.js integration into system 
-- [ ] Ensure CSV export is prepared for final demo
-- [ ] Add tool tips for demo
+- [x] Ensure CSV export is prepared for final demo
+- [x] Add tool tips for demo
